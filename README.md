@@ -25,9 +25,9 @@ A high-performance Manifest V3 Chrome Extension designed for Indian stock market
 2. Navigate to `chrome://extensions/` in your address bar.
 3. Enable **Developer mode** using the toggle switch in the top-right corner.
 4. Click the **Load unpacked** button in the top-left.
-5. Select the project folder:
-   ```
-   /Users/home/.gemini/antigravity/scratch/ipo-gmp-tracker-extension
+5. Select your cloned project folder (`ipo-gmp-tracker-extension/`):
+   ```bash
+   git clone https://github.com/saksham-wadhwa-0008/ipo-gmp-tracker-extension.git
    ```
 6. The extension icon will appear in your Chrome toolbar. Pin it for quick access!
 
@@ -66,7 +66,7 @@ Click the extension icon from any tab:
 The extension includes a 100% passing test suite covering date parsing, currency normalization, advisory rules, and real HTML table parsing from IPO Watch:
 
 ```bash
-cd /Users/home/.gemini/antigravity/scratch/ipo-gmp-tracker-extension
+cd ipo-gmp-tracker-extension
 npm test
 ```
 
